@@ -1,0 +1,10 @@
+{
+  "name": "shu-vs-wei-rpg",
+  "version": "1.0.0",
+  "description": "Pixel art side-scrolling RPG – Three Kingdoms castle siege",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo 'Static site – no build needed'"
+  },
+  "dependencies": {}
+}
